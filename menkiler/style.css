@@ -1,0 +1,14 @@
+:root{
+    --mavi: #6bc2f1
+}
+
+.bg-mavi{
+    background-color: #6bc2f1!important;
+}
+
+.text-mavi{
+    color: #6bc2f1;
+}
+header{
+    background: url('img/headerbg.jpg') 55% 50%/cover;
+}
